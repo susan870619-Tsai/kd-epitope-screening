@@ -1,0 +1,30 @@
+# Never commit participant data or anything derived from it.
+*.xlsx
+*.xls
+*.csv
+*.prism
+*.pzfx
+
+# Fitted model objects (regenerate by running the main model script)
+*.joblib
+
+# Figure outputs
+*.png
+*.tif
+*.tiff
+*.pdf
+*.svg
+*.eps
+*.alignment.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
